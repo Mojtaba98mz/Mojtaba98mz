@@ -6,10 +6,17 @@ Senior Java Backend Engineer with 9+ years building distributed, event-driven sy
 I care most about the part of backend work where systems must never lose money, double-count it,
 or go down during a traffic spike: idempotency, concurrency control, resilience and observability.
 
-**Featured project**
+**Projects** — each one a production problem I have worked on, rebuilt as a small, tested repo
 
-- [**idempotent-payouts**](https://github.com/Mojtaba98mz/idempotent-payouts) — exactly-once payout settlement
-  under retries, Kafka redelivery, concurrent workers and crashes. Spring Boot · PostgreSQL · Redis · Kafka · Testcontainers.
+| Project | The problem it solves |
+|---|---|
+| [idempotent-payouts](https://github.com/Mojtaba98mz/idempotent-payouts) | Settling every payout exactly once under retries, Kafka redelivery, concurrent workers and crashes |
+| [gold-trading-ledger](https://github.com/Mojtaba98mz/gold-trading-ledger) | Double-entry ledger for gold trading that never overdraws, with a transactional outbox to Kafka |
+| [resilient-price-feed](https://github.com/Mojtaba98mz/resilient-price-feed) | Staying available when upstream price providers fail: timeouts, retries with jitter, circuit breakers, fallback |
+| [exactly-once-scheduler](https://github.com/Mojtaba98mz/exactly-once-scheduler) | Scheduled jobs on many instances that never run twice and never get silently skipped |
+| [kafka-tracing-demo](https://github.com/Mojtaba98mz/kafka-tracing-demo) | One trace across HTTP, async thread pools and Kafka between two services |
+
+All of them run their integration tests against real PostgreSQL, Redis and Kafka with Testcontainers.
 
 **Stack**
 
