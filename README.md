@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Mojtaba
 
-<!--
-**Mojtaba98mz/Mojtaba98mz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Java Backend Engineer with 9+ years building distributed, event-driven systems in **fintech** and
+**high-traffic consumer platforms**. Based in the Netherlands.
 
-Here are some ideas to get you started:
+I care most about the part of backend work where systems must never lose money, double-count it,
+or go down during a traffic spike: idempotency, concurrency control, resilience and observability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured project**
+
+- [**idempotent-payouts**](https://github.com/Mojtaba98mz/idempotent-payouts) — exactly-once payout settlement
+  under retries, Kafka redelivery, concurrent workers and crashes. Spring Boot · PostgreSQL · Redis · Kafka · Testcontainers.
+
+**Stack**
+
+Java 17/21 · Spring Boot 3 · Spring Cloud · Apache Kafka · RabbitMQ · Redis · PostgreSQL · MySQL ·
+Kubernetes · Docker · Resilience4j · Micrometer Tracing · Prometheus · Grafana
+
+**Elsewhere**
+
+[LinkedIn](https://www.linkedin.com/in/mojtaba-zamandi) — where I write about distributed systems and payment correctness.
